@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ドローン学習サイト（二等学科試験対応）</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>ドローン学習サイト</h1>
+    <nav>
+      <button onclick="showPage('home')">ホーム</button>
+      <button onclick="showPage('study')">用語学習</button>
+      <button onclick="showPage('quiz')">模擬試験</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ホーム画面 -->
+    <section id="home" class="page active">
+      <h2>ようこそ</h2>
+      <p>このサイトでは、二等無人航空機操縦士 学科試験の対策を進められます。</p>
+      <p>模擬試験は毎回ランダムに問題が出題されます。</p>
+    </section>
+
+    <!-- 用語学習 -->
+    <section id="study" class="page">
+      <h2>用語集（図解つき）</h2>
+      <div class="card">
+        <h3>プロペラの推力</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/0/0d/Propeller-thrust.svg" alt="プロペラ推力図解">
+        <p>回転によって下向きの空気流を発生させ、上向きの揚力が得られます。</p>
+      </div>
+      <div class="card">
+        <h3>GPSとGNSS</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/3/3d/GNSS_satellites.png" alt="GNSS衛星図解">
+        <p>GNSSは全世界的な衛星測位システムの総称で、GPSはその一部です。</p>
+      </div>
+    </section>
+
+    <!-- 模擬試験 -->
+    <section id="quiz" class="page">
+      <h2>模擬試験</h2>
+      <div id="quiz-container"></div>
+      <button id="next-btn" onclick="nextQuestion()">次へ</button>
+      <div id="result"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 ドローン学習サイト</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
